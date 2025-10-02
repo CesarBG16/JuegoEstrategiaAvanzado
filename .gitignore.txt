@@ -1,0 +1,49 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.aps
+*.bsc
+*.fxcop
+*.scc
+*.pdb
+*.obj
+*.ilk
+*.ipdb
+*.tlog
+*.trx
+*.testrunconfig
+*.vstc
+*.vssscc
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+*.lo
+*.o
+*.sdf
+*.bak
+*.log
+*.ide
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Resharper
+*.DotSettings.user
+
+# Temporary files
+*.~
+*.bak
+*.tmp
+
+# User-specific Visual Studio files
+*.csproj.user
+*.vcxproj.user
+
+# Visual Studio Code
+.vscode/
